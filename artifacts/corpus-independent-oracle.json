@@ -1,0 +1,9 @@
+{
+  "method": "Independent bounded AST arithmetic/list interpreter; test-only; no exec or neural predictions used. Unsupported/legacy scopes excluded.",
+  "checked_by_split": {
+    "train": 3452,
+    "validation": 1726,
+    "test": 2581
+  },
+  "mismatches": []
+}

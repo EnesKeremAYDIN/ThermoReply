@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "tested_at": "2026-11-22T04:00:26.805523+03:00",
+  "device": {
+    "alias": "A",
+    "address": "[redacted]",
+    "product": "Xiaomi LYWSD03MMC",
+    "hardware": "B1.4",
+    "firmware": "ThermoReply",
+    "battery_percent_reported_before_final_test": 83
+  },
+  "firmware_image": {
+    "sha256": "ae7cd0fb2b1c79463b9d67c4a1d25faa58d5c0322484ef2daccf61709640e3a3",
+    "bytes": 126500,
+    "clock_mhz": 48,
+    "ota_blocks": 7907,
+    "ota_duration_seconds": 360.69,
+    "write_without_response_characteristic": true
+  },
+  "model": {
+    "tag": "3795ea8f8a770ca6",
+    "architecture": "single-layer character-generating GRU",
+    "parameters": 39567,
+    "hidden": 80,
+    "embedding": 16,
+    "weight_precision": "INT8"
+  },
+  "inference_tests": [
+    {
+      "input": "print(abs(3035 * 3) / ((3035-3035)))",
+      "expected": "division by zero",
+      "answer": "division by zero",
+      "device_compute_us": 1104510,
+      "ble_total_ms": 1574.8605,
+      "recurrent_steps": 44,
+      "delivery_confirmed": true,
+      "execution": "device_raw"
+    },
+    {
+      "input": "print(abs(3027 * 3) / ((3027+23)))",
+      "expected": "looks fine",
+      "answer": "looks fine",
+      "device_compute_us": 875712,
+      "ble_total_ms": 1633.8639,
+      "recurrent_steps": 36,
+      "delivery_confirmed": true,
+      "execution": "device_raw"
+    },
+    {
+      "input": "answer = left * right",
+      "expected": "not sure",
+      "answer": "not sure",
+      "device_compute_us": 407050,
+      "ble_total_ms": 1542.6049,
+      "recurrent_steps": 15,
+      "delivery_confirmed": true,
+      "execution": "device_raw"
+    }
+  ],
+  "post_test_state": {
+    "connected": true,
+    "ai_status": "ready",
+    "model_tag": "3795ea8f8a770ca6",
+    "device_phase": 0,
+    "display_mode": "auto",
+    "display_activity": false,
+    "temperature_c": 31.58,
+    "humidity_percent": 46.9,
+    "battery_percent_reported": 82
+  },
+  "notes": [
+    "A battery removal/reinsert restored the standard measurement screen and advertising.",
+    "An H96 trial (model tag 92d5279bd0b0b290, image SHA-256 d6ed350614145e883231872791248c5ad70a94a2e1f057ec117f530a7911d75b) produced an incoherent answer and was replaced by the previously device-evaluated H80 model.",
+    "The post-test display state was read over GATT; no camera verification of the physical LCD digits was recorded.",
+    "Device B was not connected or modified."
+  ]
+}

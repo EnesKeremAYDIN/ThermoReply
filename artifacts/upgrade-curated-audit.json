@@ -1,0 +1,69 @@
+{
+  "method": "Human-reviewed regression and capability examples; some previously inspected failures, not a blind benchmark. No training selection on this file.",
+  "cases": [
+    {
+      "source": "print(20 / (2 - 2))",
+      "expected": "division by zero"
+    },
+    {
+      "source": "print(7 // (3-3))",
+      "expected": "division by zero"
+    },
+    {
+      "source": "print(8 % (4-4))",
+      "expected": "division by zero"
+    },
+    {
+      "source": "mystery = [6]\nprint(mystery[1])",
+      "expected": "index out of range"
+    },
+    {
+      "source": "mystery = [6]\nprint(mystery[-2])",
+      "expected": "index out of range"
+    },
+    {
+      "source": "a=[3]\nprint(a[-1])",
+      "expected": "looks fine"
+    },
+    {
+      "source": "a=[3] # initialized\nprint(a[0])",
+      "expected": "looks fine"
+    },
+    {
+      "source": "result = 0 * 0",
+      "expected": "not sure"
+    },
+    {
+      "source": "if flag: print(20 / 0)",
+      "expected": "not sure"
+    },
+    {
+      "source": "values=[4,6,8]\nprint(values[-3])",
+      "expected": "looks fine"
+    },
+    {
+      "source": "values=[4,6,8]\nprint(values[-4])",
+      "expected": "index out of range"
+    },
+    {
+      "source": "values=[]\nprint(values[-1])",
+      "expected": "accessing an empty list"
+    },
+    {
+      "source": "answer = (11 / (3 + 1))",
+      "expected": "looks fine"
+    },
+    {
+      "source": "for i in range(len(items)+1):\n    print(i)",
+      "expected": "not sure"
+    },
+    {
+      "source": "for i in range(len(items)):\n    print(items[i])",
+      "expected": "looks fine"
+    },
+    {
+      "source": "for i in range(len(items)+1):\n    print(items[i])",
+      "expected": "index out of range"
+    }
+  ]
+}

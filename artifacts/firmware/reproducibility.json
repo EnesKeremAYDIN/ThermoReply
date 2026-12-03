@@ -1,0 +1,11 @@
+{
+  "rebuilt_at_utc": "2026-11-25T13:42:20Z",
+  "upstream_repository": "https://github.com/pvvx/ATC_MiThermometer",
+  "upstream_commit": "b02b5137c14461daa7db1615e4fd9739b7a20ddd",
+  "toolchain": "tc32-elf-gcc (Telink TC32 version 2.0 build) 4.5.1.tc32-elf-1.5",
+  "toolchain_archive_sha256": "33b854be3e3db3dba4b4dacdda2cd4ea1c94dfd4d562864a095956de7991b430",
+  "rebuild_sha256": "ae7cd0fb2b1c79463b9d67c4a1d25faa58d5c0322484ef2daccf61709640e3a3",
+  "device_tested_image_sha256": "ae7cd0fb2b1c79463b9d67c4a1d25faa58d5c0322484ef2daccf61709640e3a3",
+  "byte_identical": true,
+  "method": "Isolated rebuild from the recorded source and pinned toolchain; firmware image SHA-256 matches the device-tested release image."
+}

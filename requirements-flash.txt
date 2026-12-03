@@ -1,0 +1,2 @@
+-r requirements-ble.txt
+cryptography==50.0.2

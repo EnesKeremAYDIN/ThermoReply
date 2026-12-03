@@ -1,0 +1,121 @@
+rm -f   ./out/application/print/putchar.o ./out/application/print/u_printf.o  ./out/drivers/8258/adc.o ./out/drivers/8258/aes.o ./out/drivers/8258/analog.o ./out/drivers/8258/audio.o ./out/drivers/8258/bsp.o ./out/drivers/8258/clock.o ./out/drivers/8258/emi.o ./out/drivers/8258/flash.o ./out/drivers/8258/gpio_8258.o ./out/drivers/8258/i2c.o ./out/drivers/8258/lpc.o ./out/drivers/8258/qdec.o ./out/drivers/8258/rf_pa.o ./out/drivers/8258/s7816.o ./out/drivers/8258/spi.o ./out/drivers/8258/timer.o ./out/drivers/8258/uart.o ./out/drivers/8258/watchdog.o  ./out/src/div_mod.o ./out/src/thermoreply_device.o ./out/src/thermoreply_runtime.o ./out/src/utils.o ./out/src/app.o ./out/src/lcd.o ./out/src/lcd_lywsd03mmc.o ./out/src/lcd_cgdk2.o ./out/src/lcd_mjwsd05mmc.o ./out/src/lcd_mjwsd05mmc_en.o ./out/src/lcd_mjwsd06mmc.o ./out/src/lcd_mho_c122.o ./out/src/lcd_zth03.o ./out/src/lcd_lktmzl02.o ./out/src/lcd_zy_zth02pro.o ./out/src/lcd_zth05z.o ./out/src/lcd_ts0201_wing.o ./out/src/epd_cgg1.o ./out/src/epd_cgg1n.o ./out/src/epd_mho_c401.o ./out/src/epd_mho_c401n.o ./out/src/epd_lywsd02mmc.o ./out/src/sensors.o ./out/src/sensor_lx.o ./out/src/ens160.o ./out/src/scd41.o ./out/src/ina226.o ./out/src/ina3221.o ./out/src/my18b20.o ./out/src/hx71x.o ./out/src/rtc_pcf85163.o ./out/src/bme280.o ./out/src/sdm_out.o ./out/src/trigger.o ./out/src/rds_count.o ./out/src/app_att.o ./out/src/battery.o ./out/src/rh.o ./out/src/rh2.o ./out/src/ble.o ./out/src/i2c.o ./out/src/cmd_parser.o ./out/src/ext_ota.o ./out/src/flash_eep.o ./out/src/logger.o ./out/src/blt_common.o ./out/src/ccm.o ./out/src/custom_beacon.o ./out/src/mi_beacon.o ./out/src/bthome_beacon.o ./out/src/scanning.o ./out/src/xbr818.o ./out/src/main.o ./out/src/cstartup_825x.o  sizedummy ./out/thermoreply_48.elf ./out/../thermoreply_48.bin ./out/thermoreply_48.lst
+Clean...  
+mkdir -p ./out/application/print ./out/drivers/8258 ./out/src ./out/src ./out/src
+Building file: SDK/components/application/print/putchar.c
+Building file: SDK/components/application/print/u_printf.c
+Create OUT-dir 
+Building file: SDK/components/drivers/8258/adc.c
+Building file: SDK/components/drivers/8258/aes.c
+Building file: SDK/components/drivers/8258/analog.c
+Building file: SDK/components/drivers/8258/audio.c
+Building file: SDK/components/drivers/8258/bsp.c
+Building file: SDK/components/drivers/8258/clock.c
+Building file: SDK/components/drivers/8258/emi.c
+Building file: SDK/components/drivers/8258/flash.c
+Building file: SDK/components/drivers/8258/gpio_8258.c
+Building file: SDK/components/drivers/8258/i2c.c
+Building file: SDK/components/drivers/8258/lpc.c
+Building file: SDK/components/drivers/8258/qdec.c
+Building file: SDK/components/drivers/8258/rf_pa.c
+Building file: SDK/components/drivers/8258/s7816.c
+Building file: SDK/components/drivers/8258/spi.c
+Building file: SDK/components/drivers/8258/timer.c
+Building file: SDK/components/drivers/8258/uart.c
+Building file: SDK/components/drivers/8258/watchdog.c
+Building file: src/div_mod.S
+Building file: src/thermoreply_device.c
+Building file: src/thermoreply_runtime.c
+Building file: src/utils.c
+Building file: src/app.c
+src/thermoreply_runtime.c: In function 'thermoreply_generate':
+src/thermoreply_runtime.c:149:5: warning: missing braces around initializer
+src/thermoreply_runtime.c:149:5: warning: (near initialization for 'workspace.state')
+Building file: src/lcd.c
+Building file: src/lcd_lywsd03mmc.c
+Building file: src/lcd_cgdk2.c
+Building file: src/lcd_mjwsd05mmc.c
+Building file: src/lcd_mjwsd05mmc_en.c
+Building file: src/lcd_mjwsd06mmc.c
+Building file: src/lcd_mho_c122.c
+Building file: src/lcd_zth03.c
+Building file: src/lcd_lktmzl02.c
+Building file: src/lcd_zy_zth02pro.c
+Building file: src/lcd_zth05z.c
+Building file: src/lcd_ts0201_wing.c
+Building file: src/epd_cgg1.c
+Building file: src/epd_cgg1n.c
+Building file: src/epd_mho_c401.c
+Building file: src/epd_mho_c401n.c
+Building file: src/epd_lywsd02mmc.c
+Building file: src/sensors.c
+Building file: src/sensor_lx.c
+Building file: src/ens160.c
+Building file: src/scd41.c
+Building file: src/ina226.c
+Building file: src/ina3221.c
+Building file: src/my18b20.c
+Building file: src/hx71x.c
+Building file: src/rtc_pcf85163.c
+Building file: src/bme280.c
+Building file: src/sdm_out.c
+Building file: src/trigger.c
+Building file: src/rds_count.c
+Building file: src/app_att.c
+Building file: src/battery.c
+Building file: src/rh.c
+Building file: src/rh2.c
+Building file: src/ble.c
+Building file: src/i2c.c
+Building file: src/cmd_parser.c
+Building file: src/ext_ota.c
+Building file: src/flash_eep.c
+Building file: src/logger.c
+Building file: src/blt_common.c
+Building file: src/ccm.c
+Building file: src/custom_beacon.c
+Building file: src/mi_beacon.c
+Building file: src/bthome_beacon.c
+Building file: src/scanning.c
+Building file: src/xbr818.c
+Building file: src/main.c
+Building file: src/cstartup_825x.S
+Building Standard target: out/thermoreply_48.elf
+Building Reduced target: out/thermoreply_48.elf
+Finished building target: out/thermoreply_48.elf
+ 
+Create Flash image (binary format)
+Invoking: TC32 Create Extended Listing
+copy from `./out/thermoreply_48.elf' [elf32-littletc32] to `./out/../thermoreply_48.bin' [binary]
+Firmware for OTA has been adjusted.
+Finished building: out/../thermoreply_48.bin
+ 
+TLSR825x MemInfo version 26.06.24
+Warning: Undefined symbol 'hci_rx_fifo'!
+Warning: Undefined symbol 'hci_tx_fifo'!
+Warning: Undefined symbol 'mz_mul2'!
+Warning: Undefined symbol 'puts'!
+===================================================================
+ Section|          Description| Start (hex)|   End (hex)|Used space
+-------------------------------------------------------------------
+ ramcode|   Resident Code SRAM|           0|        553C|   21820
+    text|           Code Flash|        6E00|       143D4|   54740
+  rodata| Read Only Data Flash|       143D4|       1EE08|   43572
+  rtdata|       Retention SRAM|      84553C|      846D7C|    6208
+      nc|   Wasteful Area SRAM|      846D7C|      846E00|     132
+   ictag|     Cache Table SRAM|      846E00|      846F00|     256
+  icdata|      Cache Data SRAM|      846F00|      847700|    2048
+    data|       Init Data SRAM|      847700|      84770C|      12
+     bss|        BSS Data SRAM|      847710|      847C65|    1365
+ irq_stk|        BSS Data SRAM|      847710|      847890|     384
+   stack|       CPU Stack SRAM|      847C65|      850000|   33691
+   flash|       Bin Size Flash|           0|       1EE14|  126484
+-------------------------------------------------------------------
+Start Load SRAM : 28032 (ICtag: 0x6E00)
+Total Used RRAM : 30464 from 32768
+Total Used SRAM : 31845 from 65536
+Total Free SRAM : 132 + stack[33691] = 33823
+Create Zigbee OTA image
+./zigbee_ota/1141-020a-99993001-thermoreply_48.zigbee was created with ZCL OTA Header.
+ 
+Finished building: out/thermoreply_48.lst
+ 

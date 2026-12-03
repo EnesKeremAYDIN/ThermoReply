@@ -1,0 +1,136 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "pytorch": "2.11.0+cpu",
+  "checkpoint_epoch": 56,
+  "time_to_checkpoint_seconds": 4.17,
+  "training_examples": 544,
+  "hidden_units": 48,
+  "trainable_parameters": 17759,
+  "validation": {
+    "correct": 77,
+    "total": 78
+  },
+  "fp32_held_out": {
+    "correct": 98,
+    "total": 102
+  },
+  "int8_held_out": {
+    "correct": 98,
+    "total": 102
+  },
+  "windows_client_held_out": {
+    "correct": 102,
+    "total": 102
+  },
+  "int8_fresh_list_examples": {
+    "correct": 8,
+    "total": 8
+  },
+  "int8_robust_list_examples": {
+    "correct": 33,
+    "total": 40
+  },
+  "int8_false_clear": {
+    "held_out": {
+      "looks_fine": 0,
+      "total_issues": 45
+    },
+    "fresh_lists": {
+      "looks_fine": 0,
+      "total_issues": 4
+    },
+    "robust_lists": {
+      "looks_fine": 0,
+      "total_issues": 20
+    }
+  },
+  "int8_matched_pairs": {
+    "correct": 57,
+    "total": 57
+  },
+  "int8_matches_fp32": {
+    "correct": 102,
+    "total": 102
+  },
+  "int8_by_expected_answer": {
+    "index out of range": {
+      "correct": 12,
+      "total": 12
+    },
+    "looks fine": {
+      "correct": 49,
+      "total": 49
+    },
+    "division by zero": {
+      "correct": 27,
+      "total": 27
+    },
+    "accessing an empty list": {
+      "correct": 6,
+      "total": 6
+    },
+    "not sure": {
+      "correct": 4,
+      "total": 8
+    }
+  },
+  "bytes": {
+    "parameter": 19020,
+    "tables": 514,
+    "workspace": 224
+  },
+  "windows_latency": {
+    "calls": 1020,
+    "median_us": 108.45,
+    "p95_us": 189.6
+  },
+  "sample_answers": {
+    "for i in range(len(items) + 1):\n    print(items[i])": "index out of range",
+    "for i in range(len(items)):\n    print(items[i])": "looks fine",
+    "result = total / 0": "division by zero",
+    "result = total / 2": "looks fine",
+    "items = []\nprint(items[0])": "accessing an empty list",
+    "items = [42]\nprint(items[0])": "looks fine",
+    "print(min(points))": "not sure",
+    "hello": "Enter one to three lines of Python code."
+  },
+  "errors": [],
+  "int8_fresh_list_errors": [],
+  "int8_robust_list_errors": [
+    {
+      "code": "a = [3,9]; result = (a[0],)",
+      "expected": "looks fine",
+      "actual": "accessing an empty list"
+    },
+    {
+      "code": "a = [3,9]; result = (a[-1],)",
+      "expected": "looks fine",
+      "actual": "accessing an empty list"
+    },
+    {
+      "code": "a = []\nresult = 2 * (a[0] - 1)",
+      "expected": "accessing an empty list",
+      "actual": "not sure"
+    },
+    {
+      "code": "a = [3,9]\nresult = 2 * (a[0] - 1)",
+      "expected": "looks fine",
+      "actual": "not sure"
+    },
+    {
+      "code": "a = []\nresult = 2 * (a[-1] - 1)",
+      "expected": "accessing an empty list",
+      "actual": "not sure"
+    },
+    {
+      "code": "a = [3,9]\nresult = 2 * (a[-1] - 1)",
+      "expected": "looks fine",
+      "actual": "accessing an empty list"
+    },
+    {
+      "code": "a = [3,9]\nresult = (a[0] == 3)",
+      "expected": "looks fine",
+      "actual": "accessing an empty list"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "model_header_sha256": "eb3491595f8d44fb0a56ccedbacf8ab0a56554d9b8df4da6ccfd2d071ca5f97d",
+  "hidden_absolute_bound": 4096,
+  "input_dot_abs_bound": 3349381,
+  "state_dot_abs_bound": 7839744,
+  "candidate_reset_product_abs_bound": 190775296,
+  "candidate_gate_addition_abs_bound": 59079,
+  "hidden_mix_abs_bound": 16777216,
+  "output_dot_abs_bound": 9228288,
+  "output_score_abs_bound": 68020,
+  "all_audited_int32_intermediates_fit": true,
+  "rescale_int64_product_abs_bound": 71306981376,
+  "all_audited_int64_intermediates_fit": true
+}

@@ -1,0 +1,44 @@
+{
+  "built_at": "2026-11-22T00:51:40.319816+00:00",
+  "application": "ThermoReply",
+  "toolchain": "tc32-elf-gcc (Telink TC32 version 2.0 build) 4.5.1.tc32-elf-1.5",
+  "toolchain_archive_sha256": "33b854be3e3db3dba4b4dacdda2cd4ea1c94dfd4d562864a095956de7991b430",
+  "clock_mhz": 48,
+  "bytes": 126500,
+  "sha256": "ae7cd0fb2b1c79463b9d67c4a1d25faa58d5c0322484ef2daccf61709640e3a3",
+  "static_sram_bytes": 31845,
+  "retention_and_cache_bytes": 30464,
+  "main_stack_capacity_bytes": 33691,
+  "crc_verified": true,
+  "device_tested": true,
+  "device_evidence": [
+    "artifacts/device-audit-compositional.json",
+    "artifacts/device-validation-expanded.json",
+    "artifacts/panel-hardware-expanded.json",
+    "artifacts/device-wwr-smoke-2026-11-22.json"
+  ],
+  "exact_int8_token_matches": 193,
+  "device_requests_in_accuracy_and_repeat_run": 193,
+  "observed_stack_canary_untouched_min_bytes": 32587,
+  "observed_main_stack_conservative_upper_bound_max_bytes": 1093,
+  "model_header_sha256": "3795ea8f8a770ca669d6747c898dc9b6783e9eeb2cda8035d10833dfde5f2003",
+  "firmware_source_sha256": {
+    "runtime.c": "41e2ea7c8a0eeca8634946ebedbad7341c79b0c672184b465639115760188c61",
+    "runtime.h": "eca52b48a876ccda942fd59c0ec10e8db5b0f7b2397d4e61c5f916dc28c4ccdc",
+    "firmware/thermoreply_device.c": "fc2fc4926f6cbc03d38c7a198132b50bf3832efd010375a57dd06437925912c4",
+    "firmware/thermoreply_device.h": "91174ecf63ed815829c0299b7a0fb7cba93a61cbcfd124abcbd80f269eda847e",
+    "firmware/prepare.py": "8ded5bf4afd404871faa1d8526951b2ce1892593af55a0e5b007dcdb40b201ee"
+  },
+  "write_without_response_characteristic": true,
+  "device_smoke_test": {
+    "evidence": "artifacts/device-wwr-smoke-2026-11-22.json",
+    "firmware_sha256": "ae7cd0fb2b1c79463b9d67c4a1d25faa58d5c0322484ef2daccf61709640e3a3",
+    "requests": 3,
+    "exact_expected_answers": 3,
+    "delivery_confirmed": 3,
+    "post_inference_phase": 0,
+    "connection_retained": true,
+    "display_mode": "auto",
+    "display_activity": false
+  }
+}

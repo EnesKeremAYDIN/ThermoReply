@@ -1,0 +1,9 @@
+{
+  "application": "ThermoReply",
+  "primary_port_8765_unchanged": true,
+  "fresh_start_port": 8766,
+  "version": "0.2.0",
+  "status": "passed",
+  "test_instance_disconnected": true,
+  "test_instance_stopped": true
+}

@@ -1,0 +1,867 @@
+[
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[-46]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[-46] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[-46],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[-45]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[-45] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[-45],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[-44]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[-44] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[-44],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[-1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[-1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[-1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[0]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[0] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[0],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[22]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[22] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[22],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[44]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[44] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[44],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[45]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[45] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[45],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nprobe = vector[46]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]\nanswer = abs(vector[46] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8]; print((vector[46],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[-47]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[-47] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[-47],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[-46]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[-46] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[-46],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[-45]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[-45] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[-45],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[-1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[-1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[-1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[0]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[0] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[0],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[23]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[23] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[23],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[45]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[45] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[45],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[46]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[46] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[46],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nprobe = vector[47]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]\nanswer = abs(vector[47] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13]; print((vector[47],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[-48]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[-48] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[-48],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[-47]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[-47] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[-47],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[-46]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[-46] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[-46],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[-1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[-1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[-1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[0]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[0] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[0],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[23]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[23] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[23],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[46]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[46] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[46],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[47]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[47] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[47],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nprobe = vector[48]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]\nanswer = abs(vector[48] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5]; print((vector[48],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[-49]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[-49] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[-49],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[-48]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[-48] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[-48],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[-47]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[-47] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[-47],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[-1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[-1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[-1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[0]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[0] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[0],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[1]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[1] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[1],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[24]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[24] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[24],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[47]\nprint(probe - 13)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[47] * 2)",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[47],))",
+    "expected": "looks fine",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[48]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[48] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[48],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nprobe = vector[49]\nprint(probe - 13)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]\nanswer = abs(vector[49] * 2)",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "vector = [13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10,8,6,4,2,13,11,9,7,5,3,14,12,10]; print((vector[49],))",
+    "expected": "index out of range",
+    "family": "heldout_list_composition"
+  },
+  {
+    "source": "print(abs(3011 * 3) / ((3011-3011)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3011 * 3) / ((3011+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3011 * 3) // ((3011-3011)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3011 * 3) // ((3011+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3011 * 3) % ((3011-3011)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3011 * 3) % ((3011+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3015 * 3) / ((3015-3015)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3015 * 3) / ((3015+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3015 * 3) // ((3015-3015)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3015 * 3) // ((3015+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3015 * 3) % ((3015-3015)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3015 * 3) % ((3015+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3019 * 3) / ((3019-3019)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3019 * 3) / ((3019+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3019 * 3) // ((3019-3019)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3019 * 3) // ((3019+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3019 * 3) % ((3019-3019)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3019 * 3) % ((3019+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3023 * 3) / ((3023-3023)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3023 * 3) / ((3023+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3023 * 3) // ((3023-3023)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3023 * 3) // ((3023+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3023 * 3) % ((3023-3023)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3023 * 3) % ((3023+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3027 * 3) / ((3027-3027)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3027 * 3) / ((3027+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3027 * 3) // ((3027-3027)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3027 * 3) // ((3027+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3027 * 3) % ((3027-3027)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3027 * 3) % ((3027+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3031 * 3) / ((3031-3031)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3031 * 3) / ((3031+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3031 * 3) // ((3031-3031)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3031 * 3) // ((3031+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3031 * 3) % ((3031-3031)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3031 * 3) % ((3031+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3035 * 3) / ((3035-3035)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3035 * 3) / ((3035+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3035 * 3) // ((3035-3035)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3035 * 3) // ((3035+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3035 * 3) % ((3035-3035)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3035 * 3) % ((3035+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3039 * 3) / ((3039-3039)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3039 * 3) / ((3039+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3039 * 3) // ((3039-3039)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3039 * 3) // ((3039+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3039 * 3) % ((3039-3039)))",
+    "expected": "division by zero",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "print(abs(3039 * 3) % ((3039+23)))",
+    "expected": "looks fine",
+    "family": "heldout_arithmetic_values"
+  },
+  {
+    "source": "result = total + adjustment",
+    "expected": "not sure",
+    "family": "heldout_unsupported"
+  },
+  {
+    "source": "count = len(entries)\nprint(count)",
+    "expected": "not sure",
+    "family": "heldout_unsupported"
+  },
+  {
+    "source": "for item in values:\n    print(item.upper())",
+    "expected": "not sure",
+    "family": "heldout_unsupported"
+  },
+  {
+    "source": "answer = left * right",
+    "expected": "not sure",
+    "family": "heldout_unsupported"
+  },
+  {
+    "source": "result = dict(value=2)",
+    "expected": "not sure",
+    "family": "heldout_unsupported"
+  }
+]

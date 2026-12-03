@@ -1,0 +1,93 @@
+{
+  "status": "complete",
+  "evaluated_at": "2026-11-20",
+  "device": {
+    "model": "Xiaomi LYWSD03MMC",
+    "hardware": "B1.4",
+    "clock_mhz": 48,
+    "application_name": "ThermoReply",
+    "model_tag": "3795ea8f8a770ca6"
+  },
+  "model": {
+    "architecture": "single-layer character-generating GRU",
+    "parameters": 39567,
+    "input_vocabulary": 360,
+    "output_alphabet": 127,
+    "embedding": 16,
+    "hidden": 80,
+    "max_input_tokens": 192,
+    "fixed_int8_model_bytes": 41404,
+    "activation_table_bytes": 514,
+    "workspace_bytes": 352
+  },
+  "accuracy": {
+    "selection_validation": {
+      "correct": 2015,
+      "total": 2018,
+      "used_for_model_selection": true
+    },
+    "compositional_holdout_host": {
+      "correct": 166,
+      "total": 173,
+      "false_clear": 0,
+      "issue_total": 60,
+      "false_alarm": 6,
+      "safe_total": 108,
+      "unsupported_correct_abstentions": 4,
+      "unsupported_total": 5
+    },
+    "compositional_holdout_device": {
+      "correct": 166,
+      "total": 173,
+      "false_clear": 0,
+      "issue_total": 60,
+      "false_alarm": 6,
+      "safe_total": 108,
+      "unsupported_correct_abstentions": 4,
+      "unsupported_total": 5
+    }
+  },
+  "device_audit": {
+    "distinct_cases": 173,
+    "repeated_load_requests": 20,
+    "raw_device_windows_token_parity": 193,
+    "all_delivery_confirmed": true,
+    "mcu_compute_ms_p50": 3124.4,
+    "mcu_compute_ms_p95": 3479.3,
+    "host_round_trip_ms_p50": 4056.6,
+    "host_round_trip_ms_p95": 5059.6,
+    "decode_character_ids_per_second_p50": 31.4,
+    "minimum_untouched_stack_canary_bytes": 32587
+  },
+  "firmware": {
+    "ota_bytes": 126500,
+    "sha256": "003fd03a1c4bbbb62790d76f5b304b6b296d468c078cd83dda6ce2da99d75cf0",
+    "static_sram_bytes": 31845,
+    "retention_cache_bytes": 30464,
+    "main_stack_capacity_bytes": 33691
+  },
+  "hardware_and_panel_checks": {
+    "protocol_stress_checks_passed": 44,
+    "protocol_stress_checks_total": 44,
+    "panel_hardware_scenarios_passed": 25,
+    "panel_hardware_scenarios_total": 25,
+    "display_modes_tested": ["thermometer", "nines", "auto"],
+    "final_device_state": "A connected, idle, Auto screen mode"
+  },
+  "limits": [
+    "This is a narrow synthetic Python-pattern classifier, not a general chatbot or Python interpreter.",
+    "The selection validation set informed candidate selection; its score is not a blind final estimate.",
+    "The 173-case holdout is small and synthetic. Related generated patterns are not representative of arbitrary user code.",
+    "The 193 parity requests include 20 repeats; repeats do not increase independent accuracy sample size.",
+    "Only device A, hardware B1.4, was upgraded and evaluated. Device B, hardware B1.6, remains unchanged.",
+    "The expanded model image has not yet completed a full restore-to-OEM-and-reinstall round trip.",
+    "No long-duration battery, current-draw, RF-range, or production-reliability study is claimed."
+  ],
+  "evidence": {
+    "model_evaluation": "model-evaluation.json",
+    "device_audit": "device-audit-compositional.json",
+    "hardware_validation": "device-validation-expanded.json",
+    "panel_hardware_test": "panel-hardware-expanded.json",
+    "firmware_manifest": "firmware/thermoreply_48mhz.manifest.json"
+  }
+}

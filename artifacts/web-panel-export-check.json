@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "downloaded_file": "thermoreply-session-2026-11-19T01-03-43.129Z.json",
+  "bytes": 2727,
+  "sha256": "b6390d9c1d3f4f651a285fc819afa8704daa4e53d4611c705ec0d7169e355e56",
+  "response_count": 1,
+  "last_answer": "division by zero",
+  "no_authentication_token_exported": true
+}

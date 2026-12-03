@@ -1,0 +1,8 @@
+.build/
+__pycache__/
+.venv/
+.venv-ble/
+.private/
+
+# Isolated candidate compiler scratch; keep checkpoints and evaluation evidence.
+**/build_workspace/

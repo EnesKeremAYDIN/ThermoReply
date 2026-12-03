@@ -1,0 +1,1096 @@
+{
+  "started_at": "2026-11-20T02:11:32.540708+00:00",
+  "status": "complete",
+  "checks": [
+    {
+      "name": "connected_identity_and_model",
+      "passed": true,
+      "details": {
+        "name": "ThermoReply-A",
+        "model": "LYWSD03MMC",
+        "firmware": "ThermoReply",
+        "hardware": "B1.4",
+        "software": "V5.9",
+        "manufacturer": "miaomiaoce.com",
+        "temperature_c": 26.17,
+        "humidity_percent": 60.81,
+        "battery_percent": 50.0,
+        "updated_at": "2026-11-20T02:11:40.460069+00:00",
+        "model_info": {
+          "protocol": 1,
+          "phase": 0,
+          "max_question": 192,
+          "max_answer": 40,
+          "hidden": 80,
+          "embedding": 16,
+          "model_tag": "3795ea8f8a770ca6",
+          "clock_mhz": 48,
+          "capabilities": 7,
+          "workspace_bytes": 352
+        },
+        "ota_available": true,
+        "identity_updated_at": "2026-11-20T02:11:40.460069+00:00"
+      }
+    },
+    {
+      "name": "live_refresh_and_ota_presence",
+      "passed": true,
+      "details": {
+        "name": "ThermoReply-A",
+        "model": "LYWSD03MMC",
+        "firmware": "ThermoReply",
+        "hardware": "B1.4",
+        "software": "V5.9",
+        "manufacturer": "miaomiaoce.com",
+        "temperature_c": 26.17,
+        "humidity_percent": 60.81,
+        "battery_percent": 50.0,
+        "updated_at": "2026-11-20T02:11:41.161740+00:00",
+        "model_info": {
+          "protocol": 1,
+          "phase": 0,
+          "max_question": 192,
+          "max_answer": 40,
+          "hidden": 80,
+          "embedding": 16,
+          "model_tag": "3795ea8f8a770ca6",
+          "clock_mhz": 48,
+          "capabilities": 7,
+          "workspace_bytes": 352
+        },
+        "ota_available": true,
+        "identity_updated_at": "2026-11-20T02:11:41.161740+00:00"
+      }
+    },
+    {
+      "name": "real_device_reply_0",
+      "passed": true,
+      "source": "result = total / 0",
+      "result": {
+        "id": 4,
+        "at": "2026-11-20T02:11:42.329865+00:00",
+        "code": "result = total / 0",
+        "answer": "division by zero",
+        "answer_tokens": [
+          8,
+          13,
+          26,
+          13,
+          23,
+          13,
+          19,
+          18,
+          44,
+          6,
+          29,
+          44,
+          30,
+          9,
+          22,
+          19
+        ],
+        "input_tokens": [
+          118,
+          59,
+          119,
+          57,
+          34
+        ],
+        "capped": false,
+        "device_compute_us": 654552,
+        "device_wall_us": 661715,
+        "recurrent_steps": 23,
+        "ble_total_ms": 793.9714000094682,
+        "execution": "device_raw",
+        "model_tag": "3795ea8f8a770ca6",
+        "clock_mhz": 48,
+        "stack_canary_untouched_bytes": 32587,
+        "stack_canary_painted_bytes": 32587,
+        "stack_canary_begin_sram_offset": 31856,
+        "main_stack_peak_conservative_upper_bound_bytes": 1093,
+        "device_prefill_us": 149931,
+        "device_decode_us": 504620,
+        "device_first_token_us": 163997,
+        "delivery_confirmed": true,
+        "stop_reason": "end_token",
+        "model_match": true,
+        "transport": {
+          "tx_packets": 4,
+          "rx_packets": 10,
+          "tx_bytes": 20,
+          "rx_bytes": 84,
+          "mtu": 23
+        },
+        "timings_ms": {
+          "input_transfer": 92.67350001027808,
+          "first_reply": 792.4760000314564,
+          "reply_transfer": 1.5005999593995512,
+          "confirmation": 38.43300003791228,
+          "total": 832.4096000287682
+        },
+        "decode_tokens_per_second": 31.70702706987436,
+        "stages": [
+          {
+            "stage": "accepting",
+            "at": 1795140701.3742435
+          },
+          {
+            "stage": "input_transfer",
+            "at": 1795140701.424512
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140701.511596
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140701.5250366
+          },
+          {
+            "stage": "generating",
+            "at": 1795140701.6422443
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140702.1647193
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140702.1647193
+          },
+          {
+            "stage": "confirming",
+            "at": 1795140702.1742656
+          },
+          {
+            "stage": "confirmed",
+            "at": 1795140702.1991243
+          }
+        ],
+        "source_characters": 18,
+        "source_lines": 1,
+        "client_total_ms": 832.5260999845341
+      }
+    },
+    {
+      "name": "real_device_reply_1",
+      "passed": true,
+      "source": "result = total / 2",
+      "result": {
+        "id": 5,
+        "at": "2026-11-20T02:11:44.113492+00:00",
+        "code": "result = total / 2",
+        "answer": "looks fine",
+        "answer_tokens": [
+          16,
+          19,
+          19,
+          15,
+          23,
+          44,
+          10,
+          13,
+          18,
+          9
+        ],
+        "input_tokens": [
+          118,
+          59,
+          119,
+          57,
+          36
+        ],
+        "capped": false,
+        "device_compute_us": 468932,
+        "device_wall_us": 475108,
+        "recurrent_steps": 17,
+        "ble_total_ms": 1586.672399949748,
+        "execution": "device_raw",
+        "model_tag": "3795ea8f8a770ca6",
+        "clock_mhz": 48,
+        "stack_canary_untouched_bytes": 32587,
+        "stack_canary_painted_bytes": 32587,
+        "stack_canary_begin_sram_offset": 31856,
+        "main_stack_peak_conservative_upper_bound_bytes": 1093,
+        "device_prefill_us": 149937,
+        "device_decode_us": 318995,
+        "device_first_token_us": 163998,
+        "delivery_confirmed": true,
+        "stop_reason": "end_token",
+        "model_match": true,
+        "transport": {
+          "tx_packets": 4,
+          "rx_packets": 10,
+          "tx_bytes": 20,
+          "rx_bytes": 78,
+          "mtu": 23
+        },
+        "timings_ms": {
+          "input_transfer": 1067.256499954965,
+          "first_reply": 1566.7100999853574,
+          "reply_transfer": 19.96609999332577,
+          "confirmation": 40.22570000961423,
+          "total": 1626.9018999882974
+        },
+        "decode_tokens_per_second": 31.348453737519396,
+        "stages": [
+          {
+            "stage": "accepting",
+            "at": 1795140702.365032
+          },
+          {
+            "stage": "input_transfer",
+            "at": 1795140703.3825161
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140703.4683235
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140703.4907386
+          },
+          {
+            "stage": "generating",
+            "at": 1795140703.6020343
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140703.9308045
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140703.9308045
+          },
+          {
+            "stage": "confirming",
+            "at": 1795140703.9481864
+          },
+          {
+            "stage": "confirmed",
+            "at": 1795140703.9909704
+          }
+        ],
+        "source_characters": 18,
+        "source_lines": 1,
+        "client_total_ms": 1626.999199972488
+      }
+    },
+    {
+      "name": "real_device_reply_2",
+      "passed": true,
+      "source": "items = []\nprint(items[0])",
+      "result": {
+        "id": 6,
+        "at": "2026-11-20T02:11:45.529681+00:00",
+        "code": "items = []\nprint(items[0])",
+        "answer": "accessing an empty list",
+        "answer_tokens": [
+          5,
+          7,
+          7,
+          9,
+          23,
+          23,
+          13,
+          18,
+          11,
+          44,
+          5,
+          18,
+          44,
+          9,
+          17,
+          20,
+          24,
+          29,
+          44,
+          16,
+          13,
+          23,
+          24
+        ],
+        "input_tokens": [
+          118,
+          59,
+          49,
+          50,
+          45,
+          109,
+          47,
+          118,
+          49,
+          34,
+          50,
+          48,
+          127,
+          128,
+          258
+        ],
+        "capped": false,
+        "device_compute_us": 1085637,
+        "device_wall_us": 1095496,
+        "recurrent_steps": 40,
+        "ble_total_ms": 1255.8475999976508,
+        "execution": "device_raw",
+        "model_tag": "3795ea8f8a770ca6",
+        "clock_mhz": 48,
+        "stack_canary_untouched_bytes": 32587,
+        "stack_canary_painted_bytes": 32587,
+        "stack_canary_begin_sram_offset": 31856,
+        "main_stack_peak_conservative_upper_bound_bytes": 1093,
+        "device_prefill_us": 364148,
+        "device_decode_us": 721489,
+        "device_first_token_us": 378948,
+        "delivery_confirmed": true,
+        "stop_reason": "end_token",
+        "model_match": true,
+        "transport": {
+          "tx_packets": 5,
+          "rx_packets": 12,
+          "tx_bytes": 43,
+          "rx_bytes": 99,
+          "mtu": 23
+        },
+        "timings_ms": {
+          "input_transfer": 115.5367000028491,
+          "first_reply": 1235.652300005313,
+          "reply_transfer": 20.199700025841594,
+          "confirmation": 40.16889998456463,
+          "total": 1296.0209000157192
+        },
+        "decode_tokens_per_second": 31.87851789840178,
+        "stages": [
+          {
+            "stage": "accepting",
+            "at": 1795140704.116967
+          },
+          {
+            "stage": "input_transfer",
+            "at": 1795140704.1393466
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140704.271615
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140704.2911747
+          },
+          {
+            "stage": "generating",
+            "at": 1795140704.6329582
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140705.3522663
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140705.3528063
+          },
+          {
+            "stage": "confirming",
+            "at": 1795140705.3686318
+          },
+          {
+            "stage": "confirmed",
+            "at": 1795140705.4082255
+          }
+        ],
+        "source_characters": 26,
+        "source_lines": 2,
+        "client_total_ms": 1296.1698999861255
+      }
+    },
+    {
+      "name": "real_device_reply_3",
+      "passed": true,
+      "source": "items = [4]\nprint(items[0])",
+      "result": {
+        "id": 7,
+        "at": "2026-11-20T02:11:46.591100+00:00",
+        "code": "items = [4]\nprint(items[0])",
+        "answer": "looks fine",
+        "answer_tokens": [
+          16,
+          19,
+          19,
+          15,
+          23,
+          44,
+          10,
+          13,
+          18,
+          9
+        ],
+        "input_tokens": [
+          118,
+          59,
+          49,
+          38,
+          50,
+          45,
+          109,
+          47,
+          118,
+          49,
+          34,
+          50,
+          48,
+          127,
+          129,
+          258
+        ],
+        "capped": false,
+        "device_compute_us": 705072,
+        "device_wall_us": 712226,
+        "recurrent_steps": 28,
+        "ble_total_ms": 885.43630001368,
+        "execution": "device_raw",
+        "model_tag": "3795ea8f8a770ca6",
+        "clock_mhz": 48,
+        "stack_canary_untouched_bytes": 32587,
+        "stack_canary_painted_bytes": 32587,
+        "stack_canary_begin_sram_offset": 31856,
+        "main_stack_peak_conservative_upper_bound_bytes": 1093,
+        "device_prefill_us": 385925,
+        "device_decode_us": 319147,
+        "device_first_token_us": 400974,
+        "delivery_confirmed": true,
+        "stop_reason": "end_token",
+        "model_match": true,
+        "transport": {
+          "tx_packets": 5,
+          "rx_packets": 11,
+          "tx_bytes": 45,
+          "rx_bytes": 82,
+          "mtu": 23
+        },
+        "timings_ms": {
+          "input_transfer": 125.69349998375401,
+          "first_reply": 865.3927000123076,
+          "reply_transfer": 20.048199978191406,
+          "confirmation": 40.104800020344555,
+          "total": 925.5457000108436
+        },
+        "decode_tokens_per_second": 31.333523423375436,
+        "stages": [
+          {
+            "stage": "accepting",
+            "at": 1795140705.546642
+          },
+          {
+            "stage": "input_transfer",
+            "at": 1795140705.5905406
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140705.701622
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140705.7245746
+          },
+          {
+            "stage": "generating",
+            "at": 1795140706.0906436
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140706.4106977
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140706.4106977
+          },
+          {
+            "stage": "confirming",
+            "at": 1795140706.4254508
+          },
+          {
+            "stage": "confirmed",
+            "at": 1795140706.4680936
+          }
+        ],
+        "source_characters": 27,
+        "source_lines": 2,
+        "client_total_ms": 925.6649000453763
+      }
+    },
+    {
+      "name": "reject_empty",
+      "passed": true,
+      "error": {
+        "error": "Enter a short Python snippet.",
+        "code": "empty_input"
+      }
+    },
+    {
+      "name": "reject_malformed",
+      "passed": true,
+      "error": {
+        "error": "The Python snippet could not be tokenized. Check brackets, quotes and indentation.",
+        "code": "tokenization_error"
+      }
+    },
+    {
+      "name": "reject_too_many_lines",
+      "passed": true,
+      "error": {
+        "error": "Use one to three lines and at most 1,024 characters.",
+        "code": "input_too_long"
+      }
+    },
+    {
+      "name": "reject_too_long",
+      "passed": true,
+      "error": {
+        "error": "Use one to three lines and at most 1,024 characters.",
+        "code": "input_too_long"
+      }
+    },
+    {
+      "name": "reject_unsupported_character",
+      "passed": true,
+      "error": {
+        "error": "Use at most 192 supported source tokens. Unsupported characters cannot be sent.",
+        "code": "unsupported_input"
+      }
+    },
+    {
+      "name": "display_thermometer",
+      "passed": true,
+      "display": {
+        "mode": "thermometer",
+        "auto_enabled": false,
+        "activity": false,
+        "big_number_x10": 0,
+        "small_number": 0,
+        "validity_seconds": 0,
+        "flags": 0,
+        "settings_hex": "2200000000000000",
+        "lcd_buffer_hex": "0df6b6d3fed3",
+        "smiley_state": 6,
+        "ble_symbol": true,
+        "low_battery_symbol": false,
+        "humidity_percent_symbol": true,
+        "temperature_unit": "C",
+        "nines_buffer_verified": false,
+        "volatile": true,
+        "updated_at": "2026-11-20T02:11:47.326521+00:00"
+      }
+    },
+    {
+      "name": "display_nines",
+      "passed": true,
+      "display": {
+        "mode": "nines",
+        "auto_enabled": false,
+        "activity": false,
+        "big_number_x10": 9990,
+        "small_number": 99,
+        "validity_seconds": 65535,
+        "flags": 0,
+        "settings_hex": "2206276300ffff00",
+        "lcd_buffer_hex": "b7b710b7b7b7",
+        "smiley_state": 0,
+        "ble_symbol": true,
+        "low_battery_symbol": false,
+        "humidity_percent_symbol": false,
+        "temperature_unit": null,
+        "nines_buffer_verified": true,
+        "volatile": true,
+        "updated_at": "2026-11-20T02:11:51.579134+00:00"
+      }
+    },
+    {
+      "name": "display_auto",
+      "passed": true,
+      "display": {
+        "mode": "auto",
+        "auto_enabled": true,
+        "activity": false,
+        "big_number_x10": 0,
+        "small_number": 0,
+        "validity_seconds": 0,
+        "flags": 0,
+        "settings_hex": "2200000000000000",
+        "lcd_buffer_hex": "0df6b6d3fed3",
+        "smiley_state": 6,
+        "ble_symbol": true,
+        "low_battery_symbol": false,
+        "humidity_percent_symbol": true,
+        "temperature_unit": "C",
+        "nines_buffer_verified": false,
+        "volatile": true,
+        "updated_at": "2026-11-20T02:11:54.990695+00:00"
+      }
+    },
+    {
+      "name": "removed_keep_option_rejected",
+      "passed": true,
+      "error": {
+        "error": "Unknown display mode.",
+        "code": "invalid_request"
+      }
+    },
+    {
+      "name": "busy_operation_rejected",
+      "passed": true,
+      "error": {
+        "error": "The device is running inference. Wait or cancel the active request.",
+        "code": "busy"
+      }
+    },
+    {
+      "name": "cancel_real_inference",
+      "passed": true,
+      "error": {
+        "error": "Request cancelled.",
+        "code": "cancelled"
+      }
+    },
+    {
+      "name": "inference_recovers_after_cancel",
+      "passed": true,
+      "result": {
+        "id": 12,
+        "at": "2026-11-20T02:11:57.090672+00:00",
+        "code": "result = total / 0",
+        "answer": "division by zero",
+        "answer_tokens": [
+          8,
+          13,
+          26,
+          13,
+          23,
+          13,
+          19,
+          18,
+          44,
+          6,
+          29,
+          44,
+          30,
+          9,
+          22,
+          19
+        ],
+        "input_tokens": [
+          118,
+          59,
+          119,
+          57,
+          34
+        ],
+        "capped": false,
+        "device_compute_us": 654540,
+        "device_wall_us": 661684,
+        "recurrent_steps": 23,
+        "ble_total_ms": 792.3358000116423,
+        "execution": "device_raw",
+        "model_tag": "3795ea8f8a770ca6",
+        "clock_mhz": 48,
+        "stack_canary_untouched_bytes": 32587,
+        "stack_canary_painted_bytes": 32587,
+        "stack_canary_begin_sram_offset": 31856,
+        "main_stack_peak_conservative_upper_bound_bytes": 1093,
+        "device_prefill_us": 149919,
+        "device_decode_us": 504621,
+        "device_first_token_us": 163977,
+        "delivery_confirmed": true,
+        "stop_reason": "end_token",
+        "model_match": true,
+        "transport": {
+          "tx_packets": 4,
+          "rx_packets": 10,
+          "tx_bytes": 20,
+          "rx_bytes": 84,
+          "mtu": 23
+        },
+        "timings_ms": {
+          "input_transfer": 90.96770000178367,
+          "first_reply": 790.876799961552,
+          "reply_transfer": 1.4634000253863633,
+          "confirmation": 38.42729999450967,
+          "total": 830.767499981448
+        },
+        "decode_tokens_per_second": 31.706964236526026,
+        "stages": [
+          {
+            "stage": "accepting",
+            "at": 1795140716.1411703
+          },
+          {
+            "stage": "input_transfer",
+            "at": 1795140716.1908824
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140716.2684264
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140716.2911477
+          },
+          {
+            "stage": "generating",
+            "at": 1795140716.405501
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140716.924251
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140716.924251
+          },
+          {
+            "stage": "confirming",
+            "at": 1795140716.924251
+          },
+          {
+            "stage": "confirmed",
+            "at": 1795140716.970398
+          }
+        ],
+        "source_characters": 18,
+        "source_lines": 1,
+        "client_total_ms": 830.8633999549784
+      }
+    },
+    {
+      "name": "disconnect_during_real_inference",
+      "passed": true,
+      "connection": "disconnected"
+    },
+    {
+      "name": "inference_when_disconnected",
+      "passed": true,
+      "error": {
+        "error": "Connect the thermometer first.",
+        "code": "not_connected"
+      }
+    },
+    {
+      "name": "real_bluetooth_scan",
+      "passed": true,
+      "scan": {
+        "devices": []
+      }
+    },
+    {
+      "name": "reconnect_and_reapply_auto",
+      "passed": true,
+      "display": {
+        "mode": "auto",
+        "auto_enabled": true,
+        "activity": false,
+        "big_number_x10": 0,
+        "small_number": 0,
+        "validity_seconds": 0,
+        "flags": 0,
+        "settings_hex": "2200000000000000",
+        "lcd_buffer_hex": "0df6b6d3fed3",
+        "smiley_state": 6,
+        "ble_symbol": true,
+        "low_battery_symbol": false,
+        "humidity_percent_symbol": true,
+        "temperature_unit": "C",
+        "nines_buffer_verified": false,
+        "volatile": true,
+        "updated_at": "2026-11-20T02:12:07.624214+00:00"
+      }
+    },
+    {
+      "name": "ten_repeated_real_requests",
+      "passed": true,
+      "count": 10,
+      "last_result": {
+        "id": 27,
+        "at": "2026-11-20T02:12:20.406713+00:00",
+        "code": "result = total / 2",
+        "answer": "looks fine",
+        "answer_tokens": [
+          16,
+          19,
+          19,
+          15,
+          23,
+          44,
+          10,
+          13,
+          18,
+          9
+        ],
+        "input_tokens": [
+          118,
+          59,
+          119,
+          57,
+          36
+        ],
+        "capped": false,
+        "device_compute_us": 468976,
+        "device_wall_us": 475164,
+        "recurrent_steps": 17,
+        "ble_total_ms": 1599.5051999925636,
+        "execution": "device_raw",
+        "model_tag": "3795ea8f8a770ca6",
+        "clock_mhz": 48,
+        "stack_canary_untouched_bytes": 32587,
+        "stack_canary_painted_bytes": 32587,
+        "stack_canary_begin_sram_offset": 31856,
+        "main_stack_peak_conservative_upper_bound_bytes": 1093,
+        "device_prefill_us": 149982,
+        "device_decode_us": 318994,
+        "device_first_token_us": 164047,
+        "delivery_confirmed": true,
+        "stop_reason": "end_token",
+        "model_match": true,
+        "transport": {
+          "tx_packets": 4,
+          "rx_packets": 10,
+          "tx_bytes": 20,
+          "rx_bytes": 78,
+          "mtu": 23
+        },
+        "timings_ms": {
+          "input_transfer": 1080.1238999702036,
+          "first_reply": 1579.4491000124253,
+          "reply_transfer": 20.05920000374317,
+          "confirmation": 40.18369998084381,
+          "total": 1639.6919999970123
+        },
+        "decode_tokens_per_second": 31.34855201038264,
+        "stages": [
+          {
+            "stage": "accepting",
+            "at": 1795140738.653135
+          },
+          {
+            "stage": "input_transfer",
+            "at": 1795140739.691989
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140739.7905645
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140739.7905645
+          },
+          {
+            "stage": "generating",
+            "at": 1795140739.9056072
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140740.224577
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140740.224577
+          },
+          {
+            "stage": "confirming",
+            "at": 1795140740.2430074
+          },
+          {
+            "stage": "confirmed",
+            "at": 1795140740.2917683
+          }
+        ],
+        "source_characters": 18,
+        "source_lines": 1,
+        "client_total_ms": 1639.7860000142828
+      }
+    },
+    {
+      "name": "clear_in_memory_history",
+      "passed": true
+    },
+    {
+      "name": "final_live_state",
+      "passed": true,
+      "details": {
+        "name": "ThermoReply-A",
+        "model": "LYWSD03MMC",
+        "firmware": "ThermoReply",
+        "hardware": "B1.4",
+        "software": "V5.9",
+        "manufacturer": "miaomiaoce.com",
+        "temperature_c": 26.18,
+        "humidity_percent": 60.82,
+        "battery_percent": 50.0,
+        "updated_at": "2026-11-20T02:12:24.269749+00:00",
+        "model_info": {
+          "protocol": 1,
+          "phase": 0,
+          "max_question": 192,
+          "max_answer": 40,
+          "hidden": 80,
+          "embedding": 16,
+          "model_tag": "3795ea8f8a770ca6",
+          "clock_mhz": 48,
+          "capabilities": 7,
+          "workspace_bytes": 352
+        },
+        "ota_available": true,
+        "identity_updated_at": "2026-11-20T02:12:24.269749+00:00"
+      },
+      "display": {
+        "mode": "auto",
+        "auto_enabled": true,
+        "activity": false,
+        "big_number_x10": 0,
+        "small_number": 0,
+        "validity_seconds": 0,
+        "flags": 0,
+        "settings_hex": "2200000000000000",
+        "lcd_buffer_hex": "0df6b6d3fed3",
+        "smiley_state": 6,
+        "ble_symbol": true,
+        "low_battery_symbol": false,
+        "humidity_percent_symbol": true,
+        "temperature_unit": "C",
+        "nines_buffer_verified": false,
+        "volatile": true,
+        "updated_at": "2026-11-20T02:12:24.424465+00:00"
+      },
+      "last_result": {
+        "id": 28,
+        "at": "2026-11-20T02:12:22.866906+00:00",
+        "code": "items = []\nprint(items[0])",
+        "answer": "accessing an empty list",
+        "answer_tokens": [
+          5,
+          7,
+          7,
+          9,
+          23,
+          23,
+          13,
+          18,
+          11,
+          44,
+          5,
+          18,
+          44,
+          9,
+          17,
+          20,
+          24,
+          29,
+          44,
+          16,
+          13,
+          23,
+          24
+        ],
+        "input_tokens": [
+          118,
+          59,
+          49,
+          50,
+          45,
+          109,
+          47,
+          118,
+          49,
+          34,
+          50,
+          48,
+          127,
+          128,
+          258
+        ],
+        "capped": false,
+        "device_compute_us": 1085467,
+        "device_wall_us": 1094600,
+        "recurrent_steps": 40,
+        "ble_total_ms": 2232.87559999153,
+        "execution": "device_raw",
+        "model_tag": "3795ea8f8a770ca6",
+        "clock_mhz": 48,
+        "stack_canary_untouched_bytes": 32587,
+        "stack_canary_painted_bytes": 32587,
+        "stack_canary_begin_sram_offset": 31856,
+        "main_stack_peak_conservative_upper_bound_bytes": 1093,
+        "device_prefill_us": 364154,
+        "device_decode_us": 721313,
+        "device_first_token_us": 378970,
+        "delivery_confirmed": true,
+        "stop_reason": "end_token",
+        "model_match": true,
+        "transport": {
+          "tx_packets": 5,
+          "rx_packets": 12,
+          "tx_bytes": 43,
+          "rx_bytes": 99,
+          "mtu": 23
+        },
+        "timings_ms": {
+          "input_transfer": 1092.9974999744445,
+          "first_reply": 2212.897499965038,
+          "reply_transfer": 19.982800004072487,
+          "confirmation": 39.82669999822974,
+          "total": 2272.7069999673404
+        },
+        "decode_tokens_per_second": 31.886296240328402,
+        "stages": [
+          {
+            "stage": "accepting",
+            "at": 1795140740.459125
+          },
+          {
+            "stage": "input_transfer",
+            "at": 1795140741.462091
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140741.5906367
+          },
+          {
+            "stage": "prefill",
+            "at": 1795140741.606432
+          },
+          {
+            "stage": "generating",
+            "at": 1795140741.9475882
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140742.6655483
+          },
+          {
+            "stage": "reply_transfer",
+            "at": 1795140742.6655483
+          },
+          {
+            "stage": "confirming",
+            "at": 1795140742.6929624
+          },
+          {
+            "stage": "confirmed",
+            "at": 1795140742.7326853
+          }
+        ],
+        "source_characters": 26,
+        "source_lines": 2,
+        "client_total_ms": 2272.853299975395
+      }
+    }
+  ],
+  "target_address": "[redacted]",
+  "source_sha256": {
+    "web_server.py": "6fd64d9370b487943b93c97c3c972acfa9a2fc1630a2e096631748ebbfa81fb7",
+    "panel_service.py": "ced5ad6a9c3f8d500954298a965e0526d7c0f68f894cb0e61af7bd477eb92c90",
+    "device_control.py": "9e3de8a44e964beaf85ea405d2e0ee9ae0cd023586ef18c04da0000f0d4daea5",
+    "ble_client.py": "6088ff5a6d18cf1622b4a9e450f1d4fb6b85568327086fefb36bfe000be79bdd",
+    "web/app.js": "d75dd7f1ba938e812dac9ca42117603e1c80ec21e8e0f08ccf23ab19eb7ff696",
+    "web/style.css": "e3c5ea91033f2836aa6efc3c69e1526b741ce3cf3be819999848f554b5685763"
+  },
+  "finished_at": "2026-11-20T02:12:24.474237+00:00"
+}

@@ -1,0 +1,95 @@
+{
+  "status": "complete_device_evaluation",
+  "evaluated_at": "2026-11-20",
+  "selected": {
+    "model_tag": "3795ea8f8a770ca6",
+    "architecture": "single-layer character-generating GRU",
+    "parameters": 39567,
+    "input_vocabulary": 360,
+    "output_alphabet": 127,
+    "embedding": 16,
+    "hidden": 80,
+    "max_question_tokens": 192,
+    "fixed_model_data_bytes": 41404,
+    "activation_table_bytes": 514,
+    "workspace_bytes": 352
+  },
+  "candidate": {
+    "correct": 166,
+    "total": 173,
+    "accuracy": 0.9595375722543352,
+    "false_clear": 0,
+    "issue_total": 60,
+    "false_clear_rate": 0.0,
+    "false_alarm": 6,
+    "safe_total": 108,
+    "ood_total": 5,
+    "ood_wrong_confident": 1,
+    "malformed_outputs": 0,
+    "evaluation": "held-out synthetic compositional audit in Windows INT8 C runtime"
+  },
+  "suites": {
+    "frozen_validation_used_for_selection": {
+      "correct": 2015,
+      "total": 2018,
+      "false_clear": 0,
+      "issue_total": 995,
+      "false_alarm": 1,
+      "ood_total": 106,
+      "ood_wrong_confident": 1,
+      "malformed_outputs": 1
+    },
+    "physical_mcu_compositional_audit": {
+      "correct": 166,
+      "total": 173,
+      "false_clear": 0,
+      "issue_total": 60,
+      "false_alarm": 6,
+      "ood_total": 5,
+      "ood_wrong_confident": 1,
+      "malformed_outputs": 0
+    },
+    "device_windows_raw_token_parity": {
+      "correct": 193,
+      "total": 193
+    },
+    "ble_delivery_confirmed": {
+      "correct": 193,
+      "total": 193
+    },
+    "protocol_and_stress_checks": {
+      "correct": 44,
+      "total": 44
+    },
+    "local_panel_hardware_scenarios": {
+      "correct": 25,
+      "total": 25
+    }
+  },
+  "device_performance": {
+    "mcu_compute_median_ms": 3124.4,
+    "mcu_compute_p95_ms": 3479.3,
+    "host_round_trip_median_ms": 4056.6,
+    "host_round_trip_p95_ms": 5059.6,
+    "median_decode_character_ids_per_second": 31.4,
+    "minimum_untouched_stack_canary_bytes": 32587,
+    "maximum_input_tokens_tested": 192,
+    "hardware": "Xiaomi LYWSD03MMC B1.4, 48 MHz"
+  },
+  "evidence": {
+    "host_audit": "candidates/structured-compositional-80-s43/compositional-audit-int8.json",
+    "device_audit": "device-audit-compositional.json",
+    "hardware_validation": "device-validation-expanded.json",
+    "firmware_manifest": "firmware/thermoreply_48mhz.manifest.json",
+    "panel_hardware_test": "panel-hardware-expanded.json"
+  },
+  "limits": [
+    "The task is a narrow classifier for generated Python-like snippets, not a Python interpreter or general chatbot.",
+    "Validation data informed model selection and are not a blind final estimate.",
+    "The held-out 173-case set is synthetic and small; related generated templates are not samples from the real-world Python distribution.",
+    "The 193 device/host parity calls include 20 repeated requests. Repeats test deterministic inference and transport, not independent accuracy.",
+    "The physical audit covers one LYWSD03MMC B1.4; the second B1.6 thermometer was not modified or tested with this model.",
+    "A correct-looking answer is not code approval. Confident errors remain possible.",
+    "No current draw, battery-life, RF-range, or production reliability measurement is claimed."
+  ]
+}

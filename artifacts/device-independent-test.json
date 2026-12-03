@@ -1,0 +1,484 @@
+{
+  "frozen_before_device_evaluation": true,
+  "model_header_sha256": "eb3491595f8d44fb0a56ccedbacf8ab0a56554d9b8df4da6ccfd2d071ca5f97d",
+  "token_disjoint_from_existing_sets": true,
+  "cases": [
+    {
+      "code": "score = (67 / 0)",
+      "expected": "division by zero",
+      "input_tokens": [
+        118,
+        59,
+        47,
+        40,
+        41,
+        57,
+        34,
+        48
+      ]
+    },
+    {
+      "code": "print((83 // 0))",
+      "expected": "division by zero",
+      "input_tokens": [
+        109,
+        47,
+        47,
+        42,
+        37,
+        57,
+        57,
+        34,
+        48,
+        48
+      ]
+    },
+    {
+      "code": "answer = (94 % 0)",
+      "expected": "division by zero",
+      "input_tokens": [
+        118,
+        59,
+        47,
+        43,
+        38,
+        58,
+        34,
+        48
+      ]
+    },
+    {
+      "code": "print(57 / (0))",
+      "expected": "division by zero",
+      "input_tokens": [
+        109,
+        47,
+        39,
+        41,
+        57,
+        47,
+        34,
+        48,
+        48
+      ]
+    },
+    {
+      "code": "value = (79 // 0) + 6",
+      "expected": "division by zero",
+      "input_tokens": [
+        118,
+        59,
+        47,
+        41,
+        43,
+        57,
+        57,
+        34,
+        48,
+        54,
+        40
+      ]
+    },
+    {
+      "code": "print(46 % (0))",
+      "expected": "division by zero",
+      "input_tokens": [
+        109,
+        47,
+        38,
+        40,
+        58,
+        47,
+        34,
+        48,
+        48
+      ]
+    },
+    {
+      "code": "score = (67 / 3)",
+      "expected": "looks fine",
+      "input_tokens": [
+        118,
+        59,
+        47,
+        40,
+        41,
+        57,
+        37,
+        48
+      ]
+    },
+    {
+      "code": "print((83 // 7))",
+      "expected": "looks fine",
+      "input_tokens": [
+        109,
+        47,
+        47,
+        42,
+        37,
+        57,
+        57,
+        41,
+        48,
+        48
+      ]
+    },
+    {
+      "code": "answer = (94 % 9)",
+      "expected": "looks fine",
+      "input_tokens": [
+        118,
+        59,
+        47,
+        43,
+        38,
+        58,
+        43,
+        48
+      ]
+    },
+    {
+      "code": "print(57 / (4))",
+      "expected": "looks fine",
+      "input_tokens": [
+        109,
+        47,
+        39,
+        41,
+        57,
+        47,
+        38,
+        48,
+        48
+      ]
+    },
+    {
+      "code": "value = (79 // 3) + 6",
+      "expected": "looks fine",
+      "input_tokens": [
+        118,
+        59,
+        47,
+        41,
+        43,
+        57,
+        57,
+        37,
+        48,
+        54,
+        40
+      ]
+    },
+    {
+      "code": "print(46 % (5))",
+      "expected": "looks fine",
+      "input_tokens": [
+        109,
+        47,
+        38,
+        40,
+        58,
+        47,
+        39,
+        48,
+        48
+      ]
+    },
+    {
+      "code": "buffer = [13,27]\nprint(abs(buffer[0]))",
+      "expected": "looks fine",
+      "input_tokens": [
+        118,
+        59,
+        49,
+        35,
+        37,
+        63,
+        36,
+        41,
+        50,
+        45,
+        109,
+        47,
+        76,
+        47,
+        118,
+        49,
+        34,
+        50,
+        48,
+        48
+      ]
+    },
+    {
+      "code": "samples = []\nprint((samples[-1] + 17) * 2)",
+      "expected": "accessing an empty list",
+      "input_tokens": [
+        118,
+        59,
+        49,
+        50,
+        45,
+        109,
+        47,
+        47,
+        118,
+        49,
+        55,
+        35,
+        50,
+        54,
+        35,
+        41,
+        48,
+        56,
+        36,
+        48
+      ]
+    },
+    {
+      "code": "samples = [13,27]\nprint((samples[-1] + 17) * 2)",
+      "expected": "looks fine",
+      "input_tokens": [
+        118,
+        59,
+        49,
+        35,
+        37,
+        63,
+        36,
+        41,
+        50,
+        45,
+        109,
+        47,
+        47,
+        118,
+        49,
+        55,
+        35,
+        50,
+        54,
+        35,
+        41,
+        48,
+        56,
+        36,
+        48
+      ]
+    },
+    {
+      "code": "values = []\nanswer = 19 + values[0] * 3",
+      "expected": "accessing an empty list",
+      "input_tokens": [
+        118,
+        59,
+        49,
+        50,
+        45,
+        119,
+        59,
+        35,
+        43,
+        54,
+        118,
+        49,
+        34,
+        50,
+        56,
+        37
+      ]
+    },
+    {
+      "code": "values = [13,27]\nanswer = 19 + values[0] * 3",
+      "expected": "looks fine",
+      "input_tokens": [
+        118,
+        59,
+        49,
+        35,
+        37,
+        63,
+        36,
+        41,
+        50,
+        45,
+        119,
+        59,
+        35,
+        43,
+        54,
+        118,
+        49,
+        34,
+        50,
+        56,
+        37
+      ]
+    },
+    {
+      "code": "for counter in range(len(entries) + 4):\n    print(entries[counter])",
+      "expected": "index out of range",
+      "input_tokens": [
+        92,
+        118,
+        97,
+        111,
+        47,
+        100,
+        47,
+        119,
+        48,
+        54,
+        38,
+        48,
+        53,
+        45,
+        46,
+        109,
+        47,
+        119,
+        49,
+        118,
+        50,
+        48
+      ]
+    },
+    {
+      "code": "for counter in range(len(entries) + 5):\n    total += entries[counter]",
+      "expected": "index out of range",
+      "input_tokens": [
+        92,
+        118,
+        97,
+        111,
+        47,
+        100,
+        47,
+        119,
+        48,
+        54,
+        39,
+        48,
+        53,
+        45,
+        46,
+        120,
+        54,
+        59,
+        119,
+        49,
+        118,
+        50
+      ]
+    },
+    {
+      "code": "for counter in range(len(entries) + 6):\n    result = entries[counter]",
+      "expected": "index out of range",
+      "input_tokens": [
+        92,
+        118,
+        97,
+        111,
+        47,
+        100,
+        47,
+        119,
+        48,
+        54,
+        40,
+        48,
+        53,
+        45,
+        46,
+        120,
+        59,
+        119,
+        49,
+        118,
+        50
+      ]
+    },
+    {
+      "code": "items = []\nprint(77)",
+      "expected": "not sure",
+      "input_tokens": [
+        118,
+        59,
+        49,
+        50,
+        45,
+        109,
+        47,
+        41,
+        41,
+        48
+      ]
+    },
+    {
+      "code": "result = numerator / denominator\nprint(result)",
+      "expected": "not sure",
+      "input_tokens": [
+        118,
+        59,
+        119,
+        57,
+        120,
+        45,
+        109,
+        47,
+        118,
+        48
+      ]
+    },
+    {
+      "code": "if ready:\n    print(28)",
+      "expected": "not sure",
+      "input_tokens": [
+        95,
+        118,
+        53,
+        45,
+        46,
+        109,
+        47,
+        36,
+        42,
+        48
+      ]
+    },
+    {
+      "code": "def example():\n    return 28",
+      "expected": "not sure",
+      "input_tokens": [
+        86,
+        118,
+        47,
+        48,
+        53,
+        45,
+        46,
+        112,
+        36,
+        42
+      ]
+    },
+    {
+      "code": "print(min(values) + 28)",
+      "expected": "not sure",
+      "input_tokens": [
+        109,
+        47,
+        103,
+        47,
+        118,
+        48,
+        54,
+        36,
+        42,
+        48
+      ]
+    }
+  ]
+}

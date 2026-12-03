@@ -1,0 +1,7 @@
+{
+  "application": "ThermoReply",
+  "service_uuid": "c7b1d100-3e04-4c5c-9d40-8048f62c26b0",
+  "data_uuid": "c7b1d101-3e04-4c5c-9d40-8048f62c26b0",
+  "model_header_sha256": "3795ea8f8a770ca669d6747c898dc9b6783e9eeb2cda8035d10833dfde5f2003",
+  "model_tag": "3795ea8f8a770ca6"
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f6f9" id="theme-color-meta">
+  <title>ThermoReply — Device Studio</title>
+  <link rel="icon" href="/icons/thermostat.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem('thermoreply-theme')==='dark')document.documentElement.dataset.theme='dark';}catch{}</script>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<a href="#code" class="skip">Skip to code editor</a>
+<main class="layout">
+<aside class="sidebar" aria-label="Device controls">
+  <div class="sidebar-top"><a class="brand" href="/" aria-label="ThermoReply home"><span class="brand-lockup"><span class="brand-mark">ThermoReply</span><span class="brand-name">DEVICE STUDIO</span></span></a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme"><span id="theme-toggle-icon" class="ui-icon icon-dark-mode" aria-hidden="true"></span></button></div>
+  <div class="sidebar-scroll">
+  <section class="card saved-card">
+    <details class="saved-section"><summary><h2>Saved devices</h2><span id="saved-count" class="source-label">0</span></summary>
+      <div id="saved-devices" class="saved-devices"><p class="field-help">Connect a thermometer and save it here for one-click switching.</p></div>
+      <form id="save-device-form" class="save-device-form"><input id="device-alias" type="text" maxlength="48" placeholder="Nickname (for example, A or B)" aria-label="Device nickname"><button id="save-device" class="button compact outline" type="submit"><span class="ui-icon icon-save" aria-hidden="true"></span>Save current</button></form>
+    </details>
+  </section>
+  <section class="card device-card">
+    <div class="section-title"><h2 id="device-panel-title">Your thermometer</h2><span class="status-pair"><span id="ai-badge" class="badge neutral">AI unknown</span><span id="connection-badge" class="badge neutral">Disconnected</span></span></div>
+    <div class="device-stage">
+      <div id="thermometer-preview" class="device-object" role="img" aria-label="Xiaomi thermometer display preview">
+        <span class="device-mi">mi</span>
+        <div class="device-lcd"><svg class="lcd-svg" viewBox="0 0 347 347" aria-hidden="true" focusable="false">
+          <g class="lcd-temperature-glyphs">
+            <g id="lcd-temp-digit-0" transform="translate(29 61)"></g>
+            <g id="lcd-temp-digit-1" transform="translate(105 61)"></g>
+            <circle id="lcd-decimal" cx="194" cy="177" r="5"></circle>
+            <g id="lcd-temp-digit-2" transform="translate(220 61)"></g>
+            <g id="lcd-unit">
+              <circle class="lcd-degree" cx="287" cy="142" r="4"></circle>
+              <g id="lcd-unit-c" transform="translate(298 135) scale(.34 .25)"></g>
+              <g id="lcd-unit-f" transform="translate(298 135) scale(.34 .25)"></g>
+            </g>
+            <path id="lcd-bluetooth" d="M7 0 19 9 12 16 19 23 7 32V18L1 24 0 23 8 16 0 8 1 7 7 13Z" transform="translate(299 61)"/>
+          </g>
+          <g id="lcd-face">
+            <g id="lcd-face-comfortable" class="lcd-face-glyph">
+              <path d="M46 220Q32 244 46 268M158 220Q172 244 158 268M59 240l10-12 10 12m21 0 10-12 10 12M76 258h22"/>
+            </g>
+            <g id="lcd-face-uncomfortable" class="lcd-face-glyph hidden">
+              <path d="M46 220Q32 244 46 268M158 220Q172 244 158 268M57 234h20m22 0h20M76 258l11-12 11 12"/>
+            </g>
+          </g>
+          <g id="lcd-humidity-digit-0" transform="translate(193 213) scale(.58 .58)"></g>
+          <g id="lcd-humidity-digit-1" transform="translate(240 213) scale(.58 .58)"></g>
+          <g id="lcd-percent"><circle cx="292" cy="267" r="4"/><circle cx="313" cy="281" r="4"/><path d="m310 262-15 25"/></g>
+          <g id="lcd-battery"><path d="M163 320h18v11h-18zM181 323h3v5h-3z"/><path class="lcd-battery-fill" d="M166 323h7v5h-7z"/></g>
+        </svg></div>
+        <span class="device-wordmark">ThermoReply</span>
+      </div>
+      <span class="preview-caption" id="lcd-caption">DISPLAY PREVIEW · NOT CONNECTED</span>
+    </div>
+    <form id="connection-form">
+      <label for="address"><span class="ui-icon icon-bluetooth" aria-hidden="true"></span>Bluetooth address</label>
+      <div class="address-row"><input id="address" name="address" placeholder="AA:BB:CC:DD:EE:FF" spellcheck="false" autocomplete="off" maxlength="17" aria-describedby="address-help"><button id="scan" class="icon-button" type="button" aria-label="Scan for thermometers" title="Scan for thermometers"><span class="ui-icon icon-search" aria-hidden="true"></span></button></div>
+      <p class="field-help" id="address-help">Connect to a nearby Xiaomi/Mijia thermometer. Available data depends on its firmware.</p>
+      <div id="scan-results" class="scan-results" hidden></div>
+      <div class="connection-actions"><button id="connect" class="button primary" type="submit"><span class="ui-icon icon-bluetooth-searching" aria-hidden="true"></span><span id="connect-label">Connect device</span></button><button id="disconnect" class="button disconnect-button" type="button" hidden><span class="ui-icon icon-bluetooth-disabled" aria-hidden="true"></span>Disconnect</button></div>
+      <details class="connection-options"><summary>Connection options</summary><label class="checkbox"><input id="known-address" type="checkbox" checked> Windows known-address connection</label><p class="field-help">Uses a previously discovered public MAC when Windows hides advertisements.</p></details>
+    </form>
+    <div id="display-control" class="display-control"><label for="display-mode"><span class="ui-icon icon-thermostat" aria-hidden="true"></span>Thermometer screen</label><div class="display-row"><select id="display-mode"><option value="auto" selected>Auto · thermometer / AI</option><option value="thermometer">Always thermometer</option><option value="nines">Always 999 / 99</option></select><button id="apply-display" class="button compact outline" type="button"><span class="ui-icon icon-done" aria-hidden="true"></span>Apply</button></div><p id="display-help" class="field-help">Temperature and humidity at rest. Nines from accepted input through confirmed delivery.</p></div>
+  </section>
+  <section class="card info-card">
+    <div class="section-title"><h2>Device details</h2><button id="refresh" class="text-button" type="button"><span class="ui-icon icon-refresh" aria-hidden="true"></span>Refresh</button></div><div class="read-status"><span id="freshness-badge" class="badge neutral">Not read</span><span id="read-countdown">Automatic reads every 60 seconds</span></div>
+    <dl class="device-facts"><div><dt>Model</dt><dd id="detail-model">—</dd></div><div><dt>Hardware</dt><dd id="detail-hardware">—</dd></div><div><dt>Firmware</dt><dd id="detail-firmware">—</dd></div><div><dt>Clock</dt><dd id="detail-clock">—</dd></div><div><dt><span class="ui-icon icon-battery-full" aria-hidden="true"></span>Battery</dt><dd id="detail-battery">—</dd></div><div><dt>Last read</dt><dd id="detail-updated">—</dd></div></dl>
+    <details class="technical"><summary>More device information</summary><dl class="device-facts extra"><div><dt>BLE name</dt><dd id="detail-name">—</dd></div><div><dt>Model ID</dt><dd id="detail-tag">—</dd></div><div><dt>Workspace</dt><dd id="detail-workspace">—</dd></div><div><dt>OTA service</dt><dd id="detail-ota">—</dd></div><div><dt>Temperature</dt><dd id="detail-temp">—</dd></div><div><dt>Humidity</dt><dd id="detail-humidity">—</dd></div><div><dt>Battery voltage</dt><dd id="detail-voltage">—</dd></div><div><dt>Sensor source</dt><dd id="detail-sensor-source">—</dd></div></dl></details>
+    <p id="stale-note" class="field-help" hidden>Last read values · device disconnected.</p>
+  </section>
+  <section class="stats" aria-label="Latest request metrics"><div class="stat"><span><span class="ui-icon icon-memory" aria-hidden="true"></span>MODEL COMPUTE</span><strong id="metric-compute">—<small>ms</small></strong><p>Measured on the MCU</p></div><div class="stat"><span><span class="ui-icon icon-bluetooth" aria-hidden="true"></span>BLUETOOTH ROUND TRIP</span><strong id="metric-ble">—<small>ms</small></strong><p>Input transfer through reply</p></div><div class="stat"><span><span class="ui-icon icon-code" aria-hidden="true"></span>GENERATED CHARACTERS</span><strong id="metric-tokens">—</strong><p>Character IDs, not LLM subwords</p></div></section>
+  <section class="card expanded-info"><div class="section-title"><h2 id="resources-title">Model & resources</h2><span class="source-label">READ / BUILD</span></div><dl id="model-summary" class="device-facts"></dl><details class="technical"><summary>Architecture & limits</summary><dl id="model-facts" class="device-facts"></dl></details><details class="technical"><summary>Memory & build evidence</summary><dl id="memory-facts" class="device-facts"></dl><p class="field-help">Workspace is only the GRU state. Static allocation and stack observations do not establish exact free RAM. SRAM capacity documentation differs; no free-memory percentage is inferred.</p></details><details class="technical"><summary>Connection & diagnostics</summary><dl id="connection-facts" class="device-facts"></dl><dl id="diagnostic-facts" class="device-facts"></dl></details></section>
+  <section class="card expanded-info"><div class="section-title"><h2>This session</h2><span class="source-label">HOST MEASURED</span></div><dl id="session-facts" class="device-facts"></dl><button id="open-evaluation" type="button" class="button outline evaluation-link">Evaluation & diagnostics <span class="ui-icon icon-arrow-forward" aria-hidden="true"></span></button></section>
+  <details class="card activity-card activity-section"><summary><h2><span class="ui-icon icon-history" aria-hidden="true"></span>Session activity</h2><span class="muted">LOCAL · IN MEMORY</span></summary><ol id="events" class="events"></ol></details>
+  <button id="reset-open" class="button outline reset-open" type="button"><span class="ui-icon icon-delete" aria-hidden="true"></span>Reset local data</button>
+  </div><div class="sidebar-bottom"><span id="server-status" class="server-state">Connecting…</span><nav class="footer-links" aria-label="Project links"><a class="footer-link" href="https://github.com/EnesKeremAYDIN/ThermoReply" target="_blank" rel="noopener noreferrer" aria-label="Open ThermoReply on GitHub" title="ThermoReply on GitHub"><span class="ui-icon icon-github-mark" aria-hidden="true"></span></a><a class="footer-link" href="https://huggingface.co/EnesKeremAYDIN/ThermoReply" target="_blank" rel="noopener noreferrer" aria-label="Open ThermoReply on Hugging Face" title="ThermoReply on Hugging Face"><img class="brand-image" src="/icons/huggingface-logo.svg" alt=""></a></nav></div>
+</aside>
+
+<div class="workspace">
+  <div id="ai-workspace" class="ai-workspace">
+  <div id="ai-workspace-content" class="ai-workspace-content">
+  <section class="card conversation-card" aria-labelledby="conversation-title">
+    <div class="conversation-header"><div><h2 id="conversation-title">Talk to ThermoReply</h2><p id="session-status">Connect your device to begin</p></div><div class="conversation-tools"><button id="export" class="text-button" type="button"><span class="ui-icon icon-download" aria-hidden="true"></span>Export</button><button id="clear" class="text-button" type="button"><span class="ui-icon icon-delete" aria-hidden="true"></span>Clear</button></div></div>
+    <div id="request-progress" class="request-progress" aria-live="polite" hidden></div><div class="scope-note"><span class="ui-icon icon-info scope-icon" aria-hidden="true"></span><p id="scope-copy">Python snippets only: zero division, empty lists and list bounds. Answers can be wrong; <code>looks fine</code> is not a correctness guarantee.</p></div>
+    <div id="conversation" class="conversation" role="log" aria-live="polite" aria-relevant="additions"><div class="empty-state" id="empty-state"><div class="empty-mark" aria-hidden="true"><span class="ui-icon icon-thermostat" aria-hidden="true"></span></div><h3>Start with a small change.</h3><p>Change <code>/ 0</code> to <code>/ 2</code> and compare the device’s replies.</p><span id="empty-note">The neural model runs on the thermometer. Responses are in English.</span></div></div>
+    <div class="example-bar" aria-label="Load an example"><span>TRY</span><button data-example="division" type="button">Zero division</button><button data-example="empty" type="button">Empty list</button><button data-example="bounds" type="button">Loop bounds</button><button data-example="safe" type="button">Safe counterpart</button></div>
+    <form id="inference-form" class="composer"><div class="editor-header"><label for="code"><span class="ui-icon icon-code" aria-hidden="true"></span> Python snippet</label><span id="input-count">1 / 3 lines · 0 / 1024 chars</span></div><textarea id="code" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="editor-help input-error" placeholder="result = total / 0">result = total / 0</textarea><p id="input-error" class="input-error" role="alert" hidden></p><div class="composer-footer"><p id="editor-help">Up to 3 lines · Ctrl or Cmd + Enter to send</p><div><button id="cancel" class="button outline compact" type="button" hidden><span class="ui-icon icon-cancel" aria-hidden="true"></span>Cancel request</button><button id="send" class="button primary" type="submit"><span id="send-label">Send to device</span><span class="ui-icon icon-send" aria-hidden="true"></span></button></div></div></form>
+  </section>
+
+  <section id="evaluation-view" class="evaluation-view" aria-labelledby="evaluation-title" hidden><div class="evaluation-heading"><div><h2 id="evaluation-title">Evaluation & diagnostics</h2><p>Recorded tests and measured session data. This is not a verdict on each chat reply.</p></div><button id="back-chat" type="button" class="button outline"><span class="ui-icon icon-arrow-back" aria-hidden="true"></span>Back to chat</button></div><div class="evaluation-scroll"><div class="evaluation-grid"><section class="card evaluation-card"><h3>Model evaluation</h3><p class="field-help">Independent dataset results, not general Python correctness. Evaluation is shown only for the matching model.</p><div id="evaluation-results"></div></section><section class="card evaluation-card"><h3>Latest request latencies</h3><div id="latency-chart" class="chart"></div><p class="field-help">Host BLE end-to-end milliseconds. Requests can have different lengths.</p></section><section class="card evaluation-card"><h3>Temperature history</h3><div id="temperature-chart" class="chart"></div><p class="field-help">Device sensor readings, °C. Kept locally in this running session.</p></section><section class="card evaluation-card"><h3>Humidity history</h3><div id="humidity-chart" class="chart"></div><p class="field-help">Device sensor readings, % RH.</p></section><section class="card evaluation-card"><h3>Reported battery history</h3><div id="battery-chart" class="chart"></div><p class="field-help">Device-reported percentage; not measured capacity or a battery-life estimate.</p></section><section class="card evaluation-card"><h3>Measurement boundaries</h3><p>MCU compute, host transport time and build sizes have separate sources. No CPU-load percentage, calibrated AI confidence or energy consumption is inferred.</p><p>Decode speed uses only measured decode time. Output tokens represent character IDs, not large-model subwords.</p><p>The display illustration is a preview, not a camera feed. Raw numeric evidence remains available in Export.</p></section></div></div></section>
+  </div>
+  <div id="ai-lock" class="ai-lock" hidden role="status" aria-live="polite"><div class="ai-lock-card"><span class="ui-icon icon-ai ai-lock-icon" aria-hidden="true"></span><h2 id="ai-lock-title">ThermoReply AI is unavailable</h2><p id="ai-lock-copy">Connect a compatible ThermoReply device to unlock this workspace.</p></div></div>
+  </div>
+</div>
+</main>
+<dialog id="reset-dialog" class="app-dialog"><form method="dialog" id="reset-form"><h2>Reset local panel data</h2><p>This clears selected local data, disconnects Bluetooth briefly, then reconnects the most recently used saved device.</p><label class="reset-option"><input id="reset-devices" type="checkbox"><span><strong>Saved devices and their history</strong><small>Device names, model details, saved sensor readings and connection history. Leave unchecked to keep these devices for automatic reconnection.</small></span></label><label class="reset-option"><input id="reset-session" type="checkbox" checked><span><strong>Session activity and measurements</strong><small>Chat replies, request metrics, charts and in-memory session diagnostics.</small></span></label><label class="reset-option"><input id="reset-preferences" type="checkbox" checked><span><strong>Remembered connection and screen preference</strong><small>Clear the separate remembered address and display choice. Automatic reconnection uses the saved-device record.</small></span></label><label class="reset-option"><input id="reset-diagnostics" type="checkbox" checked><span><strong>Diagnostic files and restore copies</strong><small>Panel logs, test snapshots and local backups. Diagnostic records for saved devices are kept.</small></span></label><p class="dialog-note">By default, saved devices remain and other local history is cleared. ThermoReply reconnects to the most recently used saved device. If none is available, the panel stays disconnected. Firmware, model and project files are kept.</p><div class="dialog-actions"><button value="cancel" class="button outline">Cancel</button><button id="reset-submit" value="reset" class="button danger">Clear data and reconnect</button></div></form></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

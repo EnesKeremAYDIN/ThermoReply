@@ -1,0 +1,126 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "pytorch": "2.11.0+cpu",
+  "checkpoint_epoch": 192,
+  "time_to_checkpoint_seconds": 9.2,
+  "training_examples": 416,
+  "validation": {
+    "correct": 50,
+    "total": 54
+  },
+  "fp32_held_out": {
+    "correct": 96,
+    "total": 102
+  },
+  "int8_held_out": {
+    "correct": 96,
+    "total": 102
+  },
+  "windows_client_held_out": {
+    "correct": 99,
+    "total": 102
+  },
+  "int8_fresh_list_examples": {
+    "correct": 2,
+    "total": 8
+  },
+  "int8_matched_pairs": {
+    "correct": 48,
+    "total": 57
+  },
+  "int8_matches_fp32": {
+    "correct": 102,
+    "total": 102
+  },
+  "int8_by_expected_answer": {
+    "index out of range": {
+      "correct": 12,
+      "total": 12
+    },
+    "looks fine": {
+      "correct": 49,
+      "total": 49
+    },
+    "division by zero": {
+      "correct": 27,
+      "total": 27
+    },
+    "accessing an empty list": {
+      "correct": 3,
+      "total": 6
+    },
+    "not sure": {
+      "correct": 5,
+      "total": 8
+    }
+  },
+  "bytes": {
+    "parameter": 19020,
+    "tables": 514,
+    "workspace": 224
+  },
+  "windows_latency": {
+    "calls": 1020,
+    "median_us": 116.4,
+    "p95_us": 211.5
+  },
+  "sample_answers": {
+    "for i in range(len(items) + 1):\n    print(items[i])": "index out of range",
+    "for i in range(len(items)):\n    print(items[i])": "looks fine",
+    "result = total / 0": "division by zero",
+    "result = total / 2": "looks fine",
+    "items = []\nprint(items[0])": "accessing an empty list",
+    "items = [42]\nprint(items[0])": "looks fine",
+    "print(min(points))": "not sure",
+    "hello": "Enter one to three lines of Python code."
+  },
+  "errors": [
+    {
+      "code": "rows = []\ntop = (rows[0])",
+      "expected": "accessing an empty list",
+      "actual": "not sure"
+    },
+    {
+      "code": "items = []; result = items[0]",
+      "expected": "accessing an empty list",
+      "actual": "looks fine"
+    },
+    {
+      "code": "items = []; result = items[-1]",
+      "expected": "accessing an empty list",
+      "actual": "looks fine"
+    }
+  ],
+  "int8_fresh_list_errors": [
+    {
+      "code": "a = []\nprint(10-a[0])",
+      "expected": "accessing an empty list",
+      "actual": "looks fine"
+    },
+    {
+      "code": "a = []\nprint(10-a[-1])",
+      "expected": "accessing an empty list",
+      "actual": "looks fine"
+    },
+    {
+      "code": "a = []\nprint((a[0])+8)",
+      "expected": "accessing an empty list",
+      "actual": "not sure"
+    },
+    {
+      "code": "a = [4,8]\nprint((a[0])+8)",
+      "expected": "looks fine",
+      "actual": "not sure"
+    },
+    {
+      "code": "a = []\nprint((a[-1])+8)",
+      "expected": "accessing an empty list",
+      "actual": "not sure"
+    },
+    {
+      "code": "a = [4,8]\nprint((a[-1])+8)",
+      "expected": "looks fine",
+      "actual": "not sure"
+    }
+  ]
+}
