@@ -85,7 +85,7 @@ Daha uzun prefill; genişleyen sözlük, büyüyen GRU ve daha uzun girdi pencer
 
 ## Ekran ve yerel panel
 
-Beklerken LCD termometre işlevini sürdürür. Auto ekran modu, istek kabul edildiği andan çıkarım, cevap aktarımı ve teslim onayına kadar `999 / 99` gösterir; ardından sensör değerlerine döner. LCD denetleyici tamponu otomatik kontrol edildi. [İki termometreli fiziksel demoyu izle](docs/assets/ThermoReply-Demo.mp4).
+Beklerken LCD termometre işlevini sürdürür. Auto ekran modu, istek kabul edildiği andan çıkarım, cevap aktarımı ve teslim onayına kadar `999 / 99` gösterir; ardından sensör değerlerine döner. LCD denetleyici tamponu otomatik kontrol edildi. [İki termometreli fiziksel demoyu izle](https://raw.githubusercontent.com/EnesKeremAYDIN/ThermoReply/main/docs/assets/ThermoReply-Demo.mp4).
 
 İsteğe bağlı [yerel web paneli](docs/Web-Panel.md), Windows bilgisayarda `http://127.0.0.1:8765` adresinde çalışır. Sensörleri, BLE durumunu, istek aşamalarını, token sayılarını, cihaz hesap sürelerini, model boyutlarını, oturum istatistiklerini ve tanılamayı gösterir. Bir BLE kumandası ve panelidir; inference sunucusu değildir.
 
@@ -128,6 +128,6 @@ Bunlar ilham ve bağlam içindir; bağımlılık veya eşdeğer benchmark değil
 - Model, sentetik Python örüntülerini sınıflandıran dar bir ağdır; sohbet LLM'i veya yorumlayıcı değildir. Kendinden emin biçimde hata yapabilir.
 - Uzun dönem pil, akım, RF menzili, sensör kalibrasyonu veya üretim güvenilirliği araştırması yapılmadı.
 - Stok firmware'e dönüp aynı AI imajını yeniden yükleme önceki bir derlemede test edildi. Genişletilmiş model yüklendikten sonra bu döngü henüz tekrarlanmadı. Arşivlenmiş stok uygulama dosyası tüm flash/anahtar yedeği değildir; [kurtarma sınırlarını](docs/Recovery.md) oku.
-- `999 / 99` ekranı denetleyici tamponuyla doğrulandı. Kamerada net okunaklı video henüz çekilmedi.
+- Fiziksel LCD'nin kamera kaydı [demo videosunda](https://raw.githubusercontent.com/EnesKeremAYDIN/ThermoReply/main/docs/assets/ThermoReply-Demo.mp4) görülebilir.
 
 Inference ve değerlendirme yereldir. Bilgisayar token ID'lerini hazırlar ve taşır; sinir ağı hesabını termometre yapar.

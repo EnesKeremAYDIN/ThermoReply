@@ -85,7 +85,7 @@ The longer prefill is an intentional cost of the wider tokenizer, larger GRU, an
 
 ## The screen and local panel
 
-At rest, the original LCD continues to work as a thermometer. In Auto screen mode, it shows `999 / 99` from accepted request start through inference, reply transfer, and delivery acknowledgement, then returns to sensor readings. The controller-buffer checks are automated. [Watch the physical two-thermometer demo](docs/assets/ThermoReply-Demo.mp4).
+At rest, the original LCD continues to work as a thermometer. In Auto screen mode, it shows `999 / 99` from accepted request start through inference, reply transfer, and delivery acknowledgement, then returns to sensor readings. The controller-buffer checks are automated. [Watch the physical two-thermometer demo](https://raw.githubusercontent.com/EnesKeremAYDIN/ThermoReply/main/docs/assets/ThermoReply-Demo.mp4).
 
 The optional [local web panel](docs/Web-Panel.md) runs on the Windows computer at `http://127.0.0.1:8765`. It shows sensor readings, BLE state, request stages, token counts, device-compute timings, model dimensions, session totals, and diagnostics. It is a local BLE remote and dashboard, not an inference server.
 
@@ -128,6 +128,6 @@ These are inspiration and context, not dependencies or equivalent benchmarks.
 - The model is a narrow synthetic Python-pattern classifier, not a conversational LLM or interpreter. It can confidently make mistakes.
 - No long-duration battery, current-draw, RF-range, sensor-calibration, or production-reliability study is claimed.
 - A previous stock-firmware round-trip was tested on an earlier build. It has not yet been repeated after the expanded model was installed. The archived stock application image is not a complete flash/key backup; read [recovery limits](docs/Recovery.md).
-- The `999 / 99` LCD path was verified through the controller buffer. A clear camera recording remains to be made.
+- A camera-recorded demonstration of the physical LCD is available [here](https://raw.githubusercontent.com/EnesKeremAYDIN/ThermoReply/main/docs/assets/ThermoReply-Demo.mp4).
 
 Inference and evaluation are local. The computer prepares and transports token IDs; the thermometer performs the neural-network computation.
